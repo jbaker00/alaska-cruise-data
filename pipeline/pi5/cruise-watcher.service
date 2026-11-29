@@ -6,4 +6,7 @@ After=network-online.target
 [Service]
 Type=oneshot
 EnvironmentFile=%h/.config/cruise-watcher.env
+# Push-only service account for the "final schedule is out" FCM push (schedule_push.py).
+# Everything else on the Pi keeps using firebase-viewer-sa.json.
+Environment=CRUISE_PUSH_SA_JSON=%h/home-console/secrets/cruise-push-sa.json
 ExecStart=%h/.local/share/cruise-watcher/venv/bin/python @PIPELINE_DIR@/watcher.py

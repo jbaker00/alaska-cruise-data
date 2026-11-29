@@ -10,11 +10,16 @@ Runs from a checkout of this repo (the same repo the app downloads from). Each r
      edits publish even without a new PDF.
   5. If anything changed, commit and push.
   6. Notify (ntfy) on new PDFs, publishes, ships missing templates, and failures.
+  7. If a season just went from preliminary to final, send the FCM topic push once
+     (schedule_push.py — its own push-only service account).
 
 Configuration (environment, typically ~/.config/cruise-watcher.env):
   NTFY_TOPIC   optional ntfy.sh topic (or full URL) for phone notifications
   STATE_DIR    default ~/.local/state/cruise-watcher (downloaded PDFs + seen-links list)
   DRY_RUN=1    no git pull/commit/push and no notifications
+  CRUISE_PUSH_SA_JSON  key for the "final schedule is out" FCM push (see schedule_push.py);
+               default ~/home-console/secrets/cruise-push-sa.json
+  FCM_TOPIC    default schedule_final
 """
 
 from __future__ import annotations
@@ -37,6 +42,7 @@ REPO = HERE.parent
 sys.path.insert(0, str(HERE))
 import build_dataset  # noqa: E402
 import parse_schedule  # noqa: E402
+import schedule_push  # noqa: E402
 
 PAGES = [
     "https://www.portseattle.org/page/port-seattle-cruise-schedule",
@@ -127,6 +133,11 @@ def process_new_pdfs(seen: dict) -> None:
         seen[url] = {**entry, "year": parsed["year"], "published": parsed["published"]}
 
 
+def schedule_announcements() -> None:
+    schedule_push.check_and_send(REPO / "version.json", STATE_DIR / "schedule_push.json",
+                                 DRY_RUN, log, notify)
+
+
 def main() -> int:
     STATE_DIR.mkdir(parents=True, exist_ok=True)
     seen_path = STATE_DIR / "seen.json"
@@ -157,9 +168,11 @@ def main() -> int:
         status = git("status", "--porcelain", "--", *paths)
         if not status.strip():
             log("nothing to publish")
+            schedule_announcements()   # retries a push that failed on an earlier run
             return 0
         if DRY_RUN:
             log("DRY_RUN — not committing:\n" + status)
+            schedule_announcements()
             return 0
         git("add", "-A", "--", *paths)
         git("commit", "-m", f"Dataset v{meta['version']} ({meta['cruiseCount']} cruises)", "--", *paths)
@@ -170,6 +183,8 @@ def main() -> int:
             if missing:
                 body += " Missing templates (sailings omitted): " + ", ".join(sorted(missing))
             notify("Cruise Finder data published", body)
+        # After the push, so the app can already download the final dates when the alert lands.
+        schedule_announcements()
         return 0
     except Exception as e:
         seen_path.write_text(json.dumps(seen, indent=2) + "\n")
