@@ -1,8 +1,8 @@
 {
- "checkedAt": "2026-12-01T10:33:25+00:00",
+ "checkedAt": "2026-12-02T10:42:36+00:00",
  "results": {
   "001E1712-3E32-5276-9675-5AA875DA70D5": {
-   "checkedAt": "2026-11-24T10:43:39+00:00",
+   "checkedAt": "2026-12-02T10:42:36+00:00",
    "date": "2027-05-14",
    "lineUrl": "https://www.royalcaribbean.com/cruises/itinerary/7-night-alaska-experience-from-seattle-on-voyager/VY07SEA-3937395707?sail-date=2027-05-14&amp;currency=USD",
    "ourEnd": "Seattle, WA",
@@ -220,7 +220,7 @@
    "verifiedOn": "2026-11-13"
   },
   "0B576851-7326-558B-87C2-DCC44644467B": {
-   "checkedAt": "2026-11-24T10:43:39+00:00",
+   "checkedAt": "2026-12-02T10:42:36+00:00",
    "date": "2027-07-15",
    "lineUrl": "https://www.oceaniacruises.com/cruises/RVA270715",
    "ourEnd": "Seattle, WA",
@@ -346,7 +346,7 @@
    "verifiedOn": "2026-11-07"
   },
   "0FF6D41A-CA55-53A2-9684-5FA5C18E4183": {
-   "checkedAt": "2026-11-24T10:43:39+00:00",
+   "checkedAt": "2026-12-02T10:42:36+00:00",
    "date": "2027-05-13",
    "lineUrl": "https://www.carnival.com/itinerary/7-day-alaska-inside-passage-and-glacier-cruise/seattle/spirit/7-days/ga7/?sailDate=05132027",
    "ourEnd": "Seattle, WA",
@@ -421,7 +421,7 @@
    "verifiedOn": "2026-11-08"
   },
   "12C91203-CC83-5C8C-B99F-731D14F94DAE": {
-   "checkedAt": "2026-11-24T10:43:39+00:00",
+   "checkedAt": "2026-12-02T10:42:36+00:00",
    "date": "2027-05-04",
    "ourEnd": "Seattle, WA",
    "ourNights": 7,
@@ -525,7 +525,7 @@
    "verifiedOn": "2026-11-23"
   },
   "17DB3296-774B-521E-974C-13224EA169C6": {
-   "checkedAt": "2026-12-01T10:33:25+00:00",
+   "checkedAt": "2026-12-02T10:42:36+00:00",
    "date": "2027-09-15",
    "error": "no listings parsed (throttled or page changed)",
    "ourEnd": "Seattle (Fishermen's Terminal)",
@@ -771,7 +771,7 @@
    "verifiedOn": "2026-11-11"
   },
   "242A474A-AE17-59B5-885B-DDF077B70F16": {
-   "checkedAt": "2026-11-24T10:43:39+00:00",
+   "checkedAt": "2026-12-02T10:42:36+00:00",
    "date": "2027-05-11",
    "ourEnd": "Seattle, WA",
    "ourNights": 7,
@@ -942,7 +942,7 @@
    "verifiedOn": "2026-11-09"
   },
   "2ADF9B55-1830-5B13-8EA4-DE74E4BEF8FE": {
-   "checkedAt": "2026-11-23T10:43:26+00:00",
+   "checkedAt": "2026-12-02T10:42:36+00:00",
    "date": "2027-10-02",
    "lineUrl": "https://www.hollandamerica.com/en/us/find-a-cruise/l7t01c/d771a",
    "ourEnd": "Vancouver, BC",
@@ -981,7 +981,7 @@
    "verifiedOn": "2026-11-11"
   },
   "2C055B1B-AA91-553E-B5CE-EB92B5118096": {
-   "checkedAt": "2026-11-24T10:43:39+00:00",
+   "checkedAt": "2026-12-02T10:42:36+00:00",
    "date": "2027-05-04",
    "lineUrl": "https://www.carnival.com/itinerary/7-day-alaska-inside-passage-and-glacier-cruise/seattle/legend/7-days/ga2/?sailDate=05042027",
    "ourEnd": "Seattle, WA",
@@ -1001,7 +1001,7 @@
    "verifiedOn": "2026-11-08"
   },
   "2C216DF7-C4BE-59F5-B618-D9D3148BC6F1": {
-   "checkedAt": "2026-11-23T10:43:26+00:00",
+   "checkedAt": "2026-12-02T10:42:36+00:00",
    "date": "2027-07-08",
    "lineUrl": "https://www.virginvoyages.com/book/voyage-planner/pre-checkout?currencyCode=USD&amp;packageCode=7NKSEV&amp;voyageId=BR2707087NKSEV",
    "ourEnd": "Seattle, WA",
@@ -1174,7 +1174,7 @@
    "verifiedOn": "2026-11-10"
   },
   "373A7A8C-C3ED-5D6B-85B0-3BCDA6A61064": {
-   "checkedAt": "2026-11-24T10:43:39+00:00",
+   "checkedAt": "2026-12-02T10:42:36+00:00",
    "date": "2027-05-18",
    "lineUrl": "https://www.carnival.com/itinerary/7-day-alaska-inside-passage-and-glacier-cruise/seattle/legend/7-days/ga2/?sailDate=05182027",
    "ourEnd": "Seattle, WA",
@@ -1234,7 +1234,7 @@
    "verifiedOn": "2026-11-03"
   },
   "38809DFE-9A46-5C5D-8CE1-6E329AF4E48E": {
-   "checkedAt": "2026-11-24T10:43:39+00:00",
+   "checkedAt": "2026-12-02T10:42:36+00:00",
    "date": "2027-07-11",
    "lineUrl": "https://www.ncl.com/vacation-builder?itineraryCode=ENCORE7SEAJNUSGYKTNVICSEA-NIC-ENCORE7SEAJNUKTNSGYVICSEA&amp;packageId=24203320&amp;stateroomTypeCode=INSIDE&amp;",
    "ourEnd": "Seattle, WA",
@@ -1288,7 +1288,7 @@
    "verifiedOn": "2026-11-05"
   },
   "3953B530-993F-533F-A8ED-20B04EFF12AB": {
-   "checkedAt": "2026-11-23T10:43:26+00:00",
+   "checkedAt": "2026-12-02T10:42:36+00:00",
    "date": "2027-07-05",
    "lineUrl": "https://www.msccruisesusa.com/search/itinerary?sort=relevance&amp;cruiseId=PO20270705SEASEA&amp;itineraryCode=UY3G",
    "ourEnd": "Seattle, WA",
@@ -1356,7 +1356,7 @@
    "verifiedOn": "2026-11-23"
   },
   "3ABF9BE2-2245-5D33-9818-F0598E21DE09": {
-   "checkedAt": "2026-11-24T10:43:39+00:00",
+   "checkedAt": "2026-12-02T10:42:36+00:00",
    "date": "2027-07-10",
    "lineUrl": "https://www.princess.com/itinerary-details/?voyageCode=1723",
    "ourEnd": "Seattle, WA",
@@ -1375,7 +1375,7 @@
    "verifiedOn": "2026-11-06"
   },
   "3AE8B029-F6D2-54B9-A3D9-EF31938F2019": {
-   "checkedAt": "2026-11-23T10:43:26+00:00",
+   "checkedAt": "2026-12-02T10:42:36+00:00",
    "date": "2027-07-05",
    "lineUrl": "https://www.royalcaribbean.com/cruises/itinerary/7-night-alaska-adventure-from-seattle-on-quantum/QN07SEA-2909514434?sail-date=2027-07-05&amp;currency=USD",
    "ourEnd": "Seattle, WA",
@@ -1518,7 +1518,7 @@
    "verifiedOn": "2026-11-05"
   },
   "42CD50C9-5049-5D2F-888E-49733438D6A2": {
-   "checkedAt": "2026-12-01T10:33:25+00:00",
+   "checkedAt": "2026-12-02T10:42:36+00:00",
    "date": "2027-10-18",
    "error": "no listings parsed (throttled or page changed)",
    "ourEnd": "Seattle, WA",
@@ -1845,7 +1845,7 @@
    "verifiedOn": "2026-11-08"
   },
   "52B32D05-FA8B-5DCF-BC84-05AC1733F627": {
-   "checkedAt": "2026-11-24T10:43:39+00:00",
+   "checkedAt": "2026-12-02T10:42:36+00:00",
    "date": "2027-07-11",
    "lineUrl": "https://www.princess.com/itinerary-details/?voyageCode=4728",
    "ourEnd": "Seattle, WA",
@@ -2445,7 +2445,7 @@
    "verifiedOn": "2026-11-05"
   },
   "697CA18F-5FCF-5DED-8420-81593B4D4872": {
-   "checkedAt": "2026-11-23T10:43:26+00:00",
+   "checkedAt": "2026-12-02T10:42:36+00:00",
    "date": "2027-09-11",
    "lineUrl": "https://www.hollandamerica.com/en/us/find-a-cruise/a7e07b/d766",
    "ourEnd": "Seattle, WA",
@@ -2633,7 +2633,7 @@
    "verifiedOn": "2026-11-10"
   },
   "73E46D41-7B50-5A3A-9272-6484009DC38A": {
-   "checkedAt": "2026-11-23T10:43:26+00:00",
+   "checkedAt": "2026-12-02T10:42:36+00:00",
    "date": "2027-09-11",
    "lineUrl": "https://www.princess.com/itinerary-details/?voyageCode=1732",
    "ourEnd": "Vancouver, BC",
@@ -2680,7 +2680,7 @@
    "verifiedOn": "2026-11-09"
   },
   "777779AC-7B5F-553F-A2BB-690AD3DB55AB": {
-   "checkedAt": "2026-11-23T10:43:26+00:00",
+   "checkedAt": "2026-12-02T10:42:36+00:00",
    "date": "2027-10-02",
    "lineUrl": "https://www.hollandamerica.com/en/us/find-a-cruise/t7p21d/d771",
    "ourEnd": "Fort Lauderdale, FL",
@@ -2952,7 +2952,7 @@
    "verifiedOn": "2026-11-11"
   },
   "805B3A2C-11A5-5A8C-A606-999A0876C18E": {
-   "checkedAt": "2026-11-24T10:43:39+00:00",
+   "checkedAt": "2026-12-02T10:42:36+00:00",
    "date": "2027-05-11",
    "lineUrl": "https://www.carnival.com/itinerary/7-day-alaska-inside-passage-and-glacier-cruise/seattle/legend/7-days/ga2/?sailDate=05112027",
    "ourEnd": "Seattle, WA",
@@ -3032,7 +3032,7 @@
    "verifiedOn": "2026-11-10"
   },
   "83FC071F-3D3B-5A5C-B1B7-CEF6E80A372D": {
-   "checkedAt": "2026-11-24T10:43:39+00:00",
+   "checkedAt": "2026-12-02T10:42:36+00:00",
    "date": "2027-05-13",
    "ourEnd": "Seattle, WA",
    "ourNights": 11,
@@ -3185,7 +3185,7 @@
    "verifiedOn": "2026-11-08"
   },
   "8A19A403-423C-5637-AE21-DABB69DA3A30": {
-   "checkedAt": "2026-11-23T10:43:26+00:00",
+   "checkedAt": "2026-12-02T10:42:36+00:00",
    "date": "2027-10-01",
    "lineUrl": "https://www.royalcaribbean.com/cruises/itinerary/25-night-transpacific-from-seattle-on-voyager/VY25SEA-4056050622?sail-date=2027-10-01&amp;currency=USD",
    "ourEnd": "Brisbane, Australia",
@@ -3245,7 +3245,7 @@
    "verifiedOn": "2026-11-10"
   },
   "8B27ED62-06DF-5700-A589-F44996332D5F": {
-   "checkedAt": "2026-11-23T10:43:26+00:00",
+   "checkedAt": "2026-12-02T10:42:36+00:00",
    "date": "2027-10-10",
    "lineUrl": "https://www.ncl.com/vacation-builder?itineraryCode=ENCORE7SEAJNUSGYKTNVICSEA-NIC-ENCORE7SEAJNUKTNSGYVICSEA&amp;packageId=27611074&amp;stateroomTypeCode=INSIDE&amp;",
    "ourEnd": "Seattle, WA",
@@ -3429,7 +3429,7 @@
    "verifiedOn": "2026-11-13"
   },
   "92EA0C5C-4ADA-5F61-83F2-245E0F7F8E61": {
-   "checkedAt": "2026-12-01T10:33:25+00:00",
+   "checkedAt": "2026-12-02T10:42:36+00:00",
    "date": "2027-04-30",
    "error": "no listings parsed (throttled or page changed)",
    "ourEnd": "Seattle, WA",
@@ -3439,7 +3439,7 @@
    "status": "error"
   },
   "931B54B8-203C-5B3E-B353-10AA6CB29109": {
-   "checkedAt": "2026-11-24T10:43:39+00:00",
+   "checkedAt": "2026-12-02T10:42:36+00:00",
    "date": "2027-05-18",
    "ourEnd": "Seattle, WA",
    "ourNights": 7,
@@ -3815,7 +3815,7 @@
    "status": "not_listed"
   },
   "A32F5E86-8A39-568F-BC33-4A93A1729703": {
-   "checkedAt": "2026-11-23T10:43:26+00:00",
+   "checkedAt": "2026-12-02T10:42:36+00:00",
    "date": "2027-10-02",
    "lineUrl": "https://www.ncl.com/vacation-builder?itineraryCode=BLISS7SEASITJNUICYKTNVICSEA-NIC-BLISS7SEAICYJNUKTNSITVICSEA&amp;packageId=24218448&amp;stateroomTypeCode=INSIDE&amp;",
    "ourEnd": "Seattle, WA",
@@ -3864,7 +3864,7 @@
    "verifiedOn": "2026-11-06"
   },
   "A3CA360C-2A60-5B0C-A5EC-087F069381B7": {
-   "checkedAt": "2026-11-24T10:43:39+00:00",
+   "checkedAt": "2026-12-02T10:42:36+00:00",
    "date": "2027-07-13",
    "lineUrl": "https://www.carnival.com/itinerary/7-day-alaska-inside-passage-and-glacier-cruise/seattle/legend/7-days/ga2/?sailDate=07132027",
    "ourEnd": "Seattle, WA",
@@ -3884,7 +3884,7 @@
    "verifiedOn": "2026-11-07"
   },
   "A50875DF-DEC5-59E9-B5BA-47B6F3912628": {
-   "checkedAt": "2026-11-24T10:43:39+00:00",
+   "checkedAt": "2026-12-02T10:42:36+00:00",
    "date": "2027-07-12",
    "lineUrl": "https://www.msccruisesusa.com/search/itinerary?sort=relevance&amp;cruiseId=PO20270712SEASEA&amp;itineraryCode=UY3G",
    "ourEnd": "Seattle, WA",
@@ -4034,7 +4034,7 @@
    "verifiedOn": "2026-11-08"
   },
   "A9B71F44-A725-5569-88E8-4EB9119D3633": {
-   "checkedAt": "2026-11-24T10:43:39+00:00",
+   "checkedAt": "2026-12-02T10:42:36+00:00",
    "date": "2027-07-15",
    "lineUrl": "https://www.virginvoyages.com/book/voyage-planner/pre-checkout?currencyCode=USD&amp;packageCode=7NKSEV&amp;voyageId=BR2707157NKSEV",
    "ourEnd": "Seattle, WA",
@@ -4181,7 +4181,7 @@
    "verifiedOn": "2026-11-05"
   },
   "AE5B2755-15B6-5C79-B87A-D35FDD68C5F6": {
-   "checkedAt": "2026-12-01T10:33:25+00:00",
+   "checkedAt": "2026-12-02T10:42:36+00:00",
    "date": "2027-09-28",
    "error": "no listings parsed (throttled or page changed)",
    "ourEnd": "Tokyo (Yokohama), Japan",
@@ -4191,7 +4191,7 @@
    "status": "error"
   },
   "AE6EBC9F-CE13-58F2-A824-265F4061CF66": {
-   "checkedAt": "2026-12-01T10:33:25+00:00",
+   "checkedAt": "2026-12-02T10:42:36+00:00",
    "date": "2027-04-23",
    "error": "no listings parsed (throttled or page changed)",
    "ourEnd": "Seattle, WA",
@@ -4245,7 +4245,7 @@
    "verifiedOn": "2026-11-12"
   },
   "B298907B-F3F3-565D-8CD8-E139E7508D47": {
-   "checkedAt": "2026-12-01T10:33:25+00:00",
+   "checkedAt": "2026-12-02T10:42:36+00:00",
    "date": "2027-10-04",
    "error": "no listings parsed (throttled or page changed)",
    "ourEnd": "Seattle, WA",
@@ -4513,7 +4513,7 @@
    "verifiedOn": "2026-11-05"
   },
   "BF9FEFD1-87DB-5177-A259-C410D53CAF1D": {
-   "checkedAt": "2026-11-23T10:43:26+00:00",
+   "checkedAt": "2026-12-02T10:42:36+00:00",
    "date": "2027-09-11",
    "lineUrl": "https://www.ncl.com/vacation-builder?itineraryCode=BLISS7SEASITJNUICYKTNVICSEA-NIC-BLISS7SEAICYJNUKTNSITVICSEA&amp;packageId=24218445&amp;stateroomTypeCode=INSIDE&amp;",
    "ourEnd": "Seattle, WA",
@@ -4690,7 +4690,7 @@
    "status": "not_listed"
   },
   "C5C66862-99F5-50A4-AC4A-BE7268658F3D": {
-   "checkedAt": "2026-11-24T10:43:39+00:00",
+   "checkedAt": "2026-12-02T10:42:36+00:00",
    "date": "2027-07-11",
    "lineUrl": "https://www.hollandamerica.com/en/us/find-a-cruise/a7e07c/n740",
    "ourEnd": "Seattle, WA",
@@ -4780,7 +4780,7 @@
    "verifiedOn": "2026-11-05"
   },
   "C71FE9EA-C272-5B28-90C5-F8163E6E04BD": {
-   "checkedAt": "2026-11-24T10:43:39+00:00",
+   "checkedAt": "2026-12-02T10:42:36+00:00",
    "date": "2027-07-12",
    "lineUrl": "https://www.royalcaribbean.com/cruises/itinerary/7-night-alaska-adventure-from-seattle-on-quantum/QN07SEA-2909514434?sail-date=2027-07-12&amp;currency=USD",
    "ourEnd": "Seattle, WA",
@@ -5146,7 +5146,7 @@
    "verifiedOn": "2026-11-03"
   },
   "D27DA062-18E4-5F8C-B888-C4774CA6CEA0": {
-   "checkedAt": "2026-12-01T10:33:25+00:00",
+   "checkedAt": "2026-12-02T10:42:36+00:00",
    "date": "2027-10-11",
    "error": "no listings parsed (throttled or page changed)",
    "ourEnd": "Seattle, WA",
@@ -5265,7 +5265,7 @@
    "verifiedOn": "2026-11-12"
   },
   "D718C5AE-7CBF-59F9-BC72-F779FF84B0FF": {
-   "checkedAt": "2026-12-01T10:33:25+00:00",
+   "checkedAt": "2026-12-02T10:42:36+00:00",
    "date": "2027-10-25",
    "error": "no listings parsed (throttled or page changed)",
    "ourEnd": "Seattle, WA",
@@ -5275,7 +5275,7 @@
    "status": "error"
   },
   "D8CA23E1-1B9D-59C0-BD04-96DB251CA9AF": {
-   "checkedAt": "2026-11-23T10:43:26+00:00",
+   "checkedAt": "2026-12-02T10:42:36+00:00",
    "date": "2027-07-08",
    "lineUrl": "https://www.carnival.com/itinerary/7-day-alaska-inside-passage-and-glacier-cruise/seattle/spirit/7-days/ga7/?sailDate=07082027",
    "ourEnd": "Seattle, WA",
@@ -5673,7 +5673,7 @@
    "verifiedOn": "2026-11-09"
   },
   "E69ADC68-7678-5414-BCDC-1B380E9FB784": {
-   "checkedAt": "2026-11-24T10:43:39+00:00",
+   "checkedAt": "2026-12-02T10:42:36+00:00",
    "date": "2027-07-10",
    "lineUrl": "https://www.hollandamerica.com/en/us/find-a-cruise/a7e07b/d751",
    "ourEnd": "Seattle, WA",
@@ -5835,7 +5835,7 @@
    "verifiedOn": "2026-11-03"
   },
   "EFE6FD4D-919C-5EC8-BAA3-0E9FA90E82A3": {
-   "checkedAt": "2026-11-24T10:43:39+00:00",
+   "checkedAt": "2026-12-02T10:42:36+00:00",
    "date": "2027-07-15",
    "lineUrl": "https://www.carnival.com/itinerary/7-day-alaska-inside-passage-and-glacier-cruise/seattle/spirit/7-days/ga7/?sailDate=07152027",
    "ourEnd": "Seattle, WA",
@@ -5884,7 +5884,7 @@
    "status": "not_listed"
   },
   "F1E169BD-A923-5703-9CE4-769BF71331CC": {
-   "checkedAt": "2026-11-24T10:43:39+00:00",
+   "checkedAt": "2026-12-02T10:42:36+00:00",
    "date": "2027-05-14",
    "ourEnd": "Seattle, WA",
    "ourNights": 7,
@@ -6087,7 +6087,7 @@
    "verifiedOn": "2026-11-03"
   },
   "F74E4D68-386B-5988-9E01-BAFAD4F23591": {
-   "checkedAt": "2026-11-23T10:43:26+00:00",
+   "checkedAt": "2026-12-02T10:42:36+00:00",
    "date": "2027-07-08",
    "lineUrl": "https://www.oceaniacruises.com/cruises/RVA270708",
    "ourEnd": "Seattle, WA",
@@ -6102,7 +6102,7 @@
    "verifiedOn": "2026-11-15"
   },
   "F8092417-25EC-5C7E-A62C-A16309585809": {
-   "checkedAt": "2026-11-24T10:43:39+00:00",
+   "checkedAt": "2026-12-02T10:42:36+00:00",
    "date": "2027-07-10",
    "lineUrl": "https://www.ncl.com/vacation-builder?itineraryCode=BLISS7SEASITJNUICYKTNVICSEA-NIC-BLISS7SEAICYJNUKTNSITVICSEA&amp;packageId=24218436&amp;stateroomTypeCode=INSIDE&amp;",
    "ourEnd": "Seattle, WA",
@@ -6160,7 +6160,7 @@
    "status": "not_listed"
   },
   "F996A2F6-9A5D-5490-BCA7-B81C23E778B1": {
-   "checkedAt": "2026-11-24T10:43:39+00:00",
+   "checkedAt": "2026-12-02T10:42:36+00:00",
    "date": "2027-05-11",
    "ourEnd": "Seattle, WA",
    "ourNights": 9,
@@ -6189,7 +6189,7 @@
    "verifiedOn": "2026-11-06"
   },
   "FA154E03-A1D6-5DE3-966B-45D0B7EF5392": {
-   "checkedAt": "2026-11-23T10:43:26+00:00",
+   "checkedAt": "2026-12-02T10:42:36+00:00",
    "date": "2027-07-06",
    "lineUrl": "https://www.carnival.com/itinerary/7-day-alaska-inside-passage-and-glacier-cruise/seattle/legend/7-days/ga2/?sailDate=07062027",
    "ourEnd": "Seattle, WA",
