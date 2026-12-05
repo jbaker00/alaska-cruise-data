@@ -1,4 +1,4 @@
-# Weekly sailing verification — 2026-12-04
+# Weekly sailing verification — 2026-12-05
 
 Checked 353 upcoming sailings against cruisetimetables.com: **303 match**, **8 mismatch**, 34 not listed, 8 errors.
 
