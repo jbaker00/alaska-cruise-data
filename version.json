@@ -1,9 +1,9 @@
 {
-  "version": 202612121058,
+  "version": 202612131058,
   "schema": 1,
-  "generatedAt": "2026-12-12T10:58:04+00:00",
+  "generatedAt": "2026-12-13T10:58:23+00:00",
   "cruiseCount": 669,
-  "sha256": "d6e1422f58f37b4f58c3925d45c84a72535c35b53e75f50791ee7ca7efcc9cd4",
+  "sha256": "c5b5a697da691ec907dbafbfd6ff2fdd38bb0b00343f6fb1b4a50519457c89ef",
   "seasons": [
     {
       "year": 2026,
