@@ -268,6 +268,230 @@
       ],
       "note": "10-night sailing (weekly check); ports approximated from the 9-night template — confirm.",
       "durationNights": 10
+    },
+    {
+      "dates": [
+        "2027-08-20"
+      ],
+      "note": "10-night Alaska round-trip (cruisetimetables.com, day-by-day; agrees with 10-day gap to the next Port of Seattle call). Fares as listed 2026-12-23.",
+      "durationNights": 10,
+      "portsOfCall": [
+        {
+          "dayNumber": 1,
+          "name": "Seattle, WA",
+          "description": "Embarkation for a 10-night Alaska round-trip.",
+          "hoursInPort": 0,
+          "isCruisingDay": false
+        },
+        {
+          "dayNumber": 2,
+          "name": "At Sea – Inside Passage",
+          "description": "Sea day.",
+          "hoursInPort": 0,
+          "isCruisingDay": true
+        },
+        {
+          "dayNumber": 3,
+          "name": "Icy Strait Point, AK",
+          "description": "Whale watching and the ZipRider at a Tlingit-owned port.",
+          "hoursInPort": 9,
+          "isCruisingDay": false
+        },
+        {
+          "dayNumber": 4,
+          "name": "Hubbard Glacier",
+          "description": "Scenic cruising at the face of North America's largest tidewater glacier.",
+          "hoursInPort": 0,
+          "isCruisingDay": true
+        },
+        {
+          "dayNumber": 5,
+          "name": "Sitka, AK",
+          "description": "Russian and Tlingit history, sea otters, and Sitka National Historical Park.",
+          "hoursInPort": 8,
+          "isCruisingDay": false
+        },
+        {
+          "dayNumber": 6,
+          "name": "Juneau, AK",
+          "description": "Mendenhall Glacier, whale watching, and the Mount Roberts Tramway.",
+          "hoursInPort": 12,
+          "isCruisingDay": false
+        },
+        {
+          "dayNumber": 7,
+          "name": "Endicott Arm & Dawes Glacier",
+          "description": "Scenic fjord cruising (Tracy Arm or Endicott Arm, depending on ice).",
+          "hoursInPort": 0,
+          "isCruisingDay": true
+        },
+        {
+          "dayNumber": 8,
+          "name": "Ketchikan, AK",
+          "description": "Creek Street, totem poles, and Misty Fjords flightseeing.",
+          "hoursInPort": 12,
+          "isCruisingDay": false
+        },
+        {
+          "dayNumber": 9,
+          "name": "At Sea – Inside Passage",
+          "description": "Sea day.",
+          "hoursInPort": 0,
+          "isCruisingDay": true
+        },
+        {
+          "dayNumber": 10,
+          "name": "Victoria, BC",
+          "description": "A call in British Columbia's capital.",
+          "hoursInPort": 10,
+          "isCruisingDay": false
+        },
+        {
+          "dayNumber": 11,
+          "name": "Seattle, WA",
+          "description": "Return to Seattle — disembarkation day.",
+          "hoursInPort": 0,
+          "isCruisingDay": false
+        }
+      ],
+      "cabinCategories": [
+        {
+          "description": "Comfortable Freestyle interior stateroom with flexible dining and NCL's signature amenities. Two lower beds convertible to queen.",
+          "pricePerPerson": 1939,
+          "squareFeet": 143,
+          "type": "Interior"
+        },
+        {
+          "description": "Ocean view stateroom with large picture window to enjoy the stunning Alaskan coastline. Freestyle dining included.",
+          "pricePerPerson": 2669,
+          "squareFeet": 176,
+          "type": "Ocean View"
+        },
+        {
+          "description": "Private balcony stateroom — perfect for watching Alaska's incredible scenery and wildlife from your own outdoor space.",
+          "pricePerPerson": 3219,
+          "squareFeet": 205,
+          "type": "Balcony"
+        },
+        {
+          "description": "The Haven Suite — NCL's ship-within-a-ship experience with private pool, dedicated restaurant, and 24-hour butler service.",
+          "pricePerPerson": 4109,
+          "squareFeet": 475,
+          "type": "Suite"
+        }
+      ]
+    },
+    {
+      "dates": [
+        "2027-09-17"
+      ],
+      "note": "10-night Alaska round-trip (cruisetimetables.com, day-by-day; agrees with 10-day gap to the next Port of Seattle call). Fares as listed 2026-12-23.",
+      "durationNights": 10,
+      "portsOfCall": [
+        {
+          "dayNumber": 1,
+          "name": "Seattle, WA",
+          "description": "Embarkation for a 10-night Alaska round-trip.",
+          "hoursInPort": 0,
+          "isCruisingDay": false
+        },
+        {
+          "dayNumber": 2,
+          "name": "At Sea – Inside Passage",
+          "description": "Sea day.",
+          "hoursInPort": 0,
+          "isCruisingDay": true
+        },
+        {
+          "dayNumber": 3,
+          "name": "Sitka, AK",
+          "description": "Russian and Tlingit history, sea otters, and Sitka National Historical Park.",
+          "hoursInPort": 7,
+          "isCruisingDay": false
+        },
+        {
+          "dayNumber": 4,
+          "name": "Skagway, AK",
+          "description": "Gold Rush town and the White Pass & Yukon Route railway.",
+          "hoursInPort": 10,
+          "isCruisingDay": false
+        },
+        {
+          "dayNumber": 5,
+          "name": "Glacier Bay National Park",
+          "description": "Scenic cruising among tidewater glaciers.",
+          "hoursInPort": 0,
+          "isCruisingDay": true
+        },
+        {
+          "dayNumber": 6,
+          "name": "Juneau, AK",
+          "description": "Mendenhall Glacier, whale watching, and the Mount Roberts Tramway.",
+          "hoursInPort": 12,
+          "isCruisingDay": false
+        },
+        {
+          "dayNumber": 7,
+          "name": "Icy Strait Point, AK",
+          "description": "Whale watching and the ZipRider at a Tlingit-owned port.",
+          "hoursInPort": 9,
+          "isCruisingDay": false
+        },
+        {
+          "dayNumber": 8,
+          "name": "Ketchikan, AK",
+          "description": "Creek Street, totem poles, and Misty Fjords flightseeing.",
+          "hoursInPort": 12,
+          "isCruisingDay": false
+        },
+        {
+          "dayNumber": 9,
+          "name": "At Sea – Inside Passage",
+          "description": "Sea day.",
+          "hoursInPort": 0,
+          "isCruisingDay": true
+        },
+        {
+          "dayNumber": 10,
+          "name": "Victoria, BC",
+          "description": "A call in British Columbia's capital.",
+          "hoursInPort": 10,
+          "isCruisingDay": false
+        },
+        {
+          "dayNumber": 11,
+          "name": "Seattle, WA",
+          "description": "Return to Seattle — disembarkation day.",
+          "hoursInPort": 0,
+          "isCruisingDay": false
+        }
+      ],
+      "cabinCategories": [
+        {
+          "description": "Comfortable Freestyle interior stateroom with flexible dining and NCL's signature amenities. Two lower beds convertible to queen.",
+          "pricePerPerson": 1889,
+          "squareFeet": 143,
+          "type": "Interior"
+        },
+        {
+          "description": "Ocean view stateroom with large picture window to enjoy the stunning Alaskan coastline. Freestyle dining included.",
+          "pricePerPerson": 2369,
+          "squareFeet": 176,
+          "type": "Ocean View"
+        },
+        {
+          "description": "Private balcony stateroom — perfect for watching Alaska's incredible scenery and wildlife from your own outdoor space.",
+          "pricePerPerson": 2659,
+          "squareFeet": 205,
+          "type": "Balcony"
+        },
+        {
+          "description": "The Haven Suite — NCL's ship-within-a-ship experience with private pool, dedicated restaurant, and 24-hour butler service.",
+          "pricePerPerson": 3799,
+          "squareFeet": 475,
+          "type": "Suite"
+        }
+      ]
     }
   ],
   "imageCredit": "Photo: Fritzmann2002 / Wikimedia Commons (CC BY-SA 4.0)"

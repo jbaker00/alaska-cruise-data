@@ -1,19 +1,8 @@
 # Weekly sailing verification — 2026-12-23
 
-Checked 353 upcoming sailings against cruisetimetables.com: **303 match**, **8 mismatch**, 34 not listed, 8 errors.
+Checked 353 upcoming sailings against cruisetimetables.com: **311 match**, **0 mismatch**, 34 not listed, 8 errors.
 
 Mismatches need a person to research (ideally in the cruise line's agent portal) and fix the ship template in `pipeline/templates/`. Nothing here changes the app data automatically.
-
-## ⚠️ Mismatches
-
-- **Brilliant Lady 2027-08-12** — app: 7 nights → Seattle, WA; source: 12 nights → Seattle, Washington (Alaska: Inside Passage & Hubbard Glacier). [line page](https://www.virginvoyages.com/book/voyage-planner/pre-checkout?currencyCode=USD&amp;packageCode=12NKSHS&amp;voyageId=BR27081212NKSHS) · [source](https://www.cruisetimetables.com/fromseattlewashington-12aug2027.html)
-- **Oceania Riviera 2027-08-12** — app: 10 nights → Seattle, WA; source: 11 nights → Vancouver, Canada (Alaskan Dreamscapes Seattle to Vancouver). [line page](https://www.oceaniacruises.com/cruises/RVA270812) · [source](https://www.cruisetimetables.com/fromseattlewashington-12aug2027.html)
-- **Norwegian Joy 2027-08-20** — app: 9 nights → Seattle, WA; source: 10 nights → Seattle, Washington (Alaska Round-trip Seattle: Hubbard Glacier, Skagway & Juneau). [line page](https://www.ncl.com/vacation-builder?itineraryCode=JOY10SEAJNUSGYHGCICYSITKTNVICSEA-NIC-JOY10SEAICYJNUKTNSITVICSEA&amp;packageId=24245720&amp;stateroomTypeCode=INSIDE&amp;) · [source](https://www.cruisetimetables.com/fromseattlewashington-20aug2027.html)
-- **Noordam 2027-08-22** — app: 7 nights → Seattle, WA; source: 14 nights → Seattle, Washington (Great Alaska Explorer). [line page](https://www.hollandamerica.com/en/us/find-a-cruise/a7l14a/n752) · [source](https://www.cruisetimetables.com/fromseattlewashington-22aug2027.html)
-- **Brilliant Lady 2027-08-24** — app: 7 nights → Seattle, WA; source: 9 nights → Seattle, Washington (Alaska: Inside Passage & Hubbard Glacier). [line page](https://www.virginvoyages.com/book/voyage-planner/pre-checkout?currencyCode=USD&amp;packageCode=9NSABC2&amp;voyageId=BR2708249NSABC2) · [source](https://www.cruisetimetables.com/fromseattlewashington-24aug2027.html)
-- **Carnival Spirit 2027-09-16** — app: 7 nights → Seattle, WA; source: 9 nights → Seattle, Washington (Alaska Inside Passage & Glacier). [line page](https://www.carnival.com/itinerary/9-day-alaska-inside-passage-and-glacier-cruise/seattle/spirit/9-days/jab/?sailDate=09162027) · [source](https://www.cruisetimetables.com/fromseattlewashington-16sep2027.html)
-- **Norwegian Joy 2027-09-17** — app: 9 nights → Seattle, WA; source: 10 nights → Seattle, Washington (Alaska Round-trip Seattle: Skagway, Ketchikan & Sitka). [line page](https://www.ncl.com/vacation-builder?itineraryCode=JOY10SEAKTNSITSGYICYJNUVICSEA-NIC-JOY10SEAICYJNUKTNSGYSITVICSEA&amp;packageId=24235222&amp;stateroomTypeCode=INSIDE&amp;) · [source](https://www.cruisetimetables.com/fromseattlewashington-17sep2027.html)
-- **Quantum of the Seas 2027-09-27** — app: 14 nights → Tokyo (Yokohama), Japan; source: 14 nights → Yokohama, Japan (Seattle To Tokyo Cruise). [line page](https://www.royalcaribbean.com/cruises/itinerary/14-night-seattle-to-tokyo-from-seattle-on-quantum/QN15SEA-2932669845?sail-date=2027-09-27&amp;currency=USD) · [source](https://www.cruisetimetables.com/fromseattlewashington-27sep2027.html)
 
 ## Not listed on the source site
 

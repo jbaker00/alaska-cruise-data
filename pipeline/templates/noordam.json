@@ -763,6 +763,133 @@
           "type": "Balcony"
         }
       ]
+    },
+    {
+      "dates": [
+        "2027-08-22"
+      ],
+      "note": "14-night Alaska round-trip (cruisetimetables.com, day-by-day; agrees with 14-day gap to the next Port of Seattle call). Fares as listed 2026-12-23.",
+      "durationNights": 14,
+      "portsOfCall": [
+        {
+          "dayNumber": 1,
+          "name": "Seattle, WA",
+          "description": "Embarkation for a 14-night Alaska round-trip.",
+          "hoursInPort": 0,
+          "isCruisingDay": false
+        },
+        {
+          "dayNumber": 2,
+          "name": "At Sea – Gulf of Alaska",
+          "description": "Sea day.",
+          "hoursInPort": 0,
+          "isCruisingDay": true
+        },
+        {
+          "dayNumber": 3,
+          "name": "At Sea – Gulf of Alaska",
+          "description": "Sea day.",
+          "hoursInPort": 0,
+          "isCruisingDay": true
+        },
+        {
+          "dayNumber": 4,
+          "name": "Kodiak, AK",
+          "description": "Island home of the Kodiak brown bear and a working fishing harbor.",
+          "hoursInPort": 6,
+          "isCruisingDay": false
+        },
+        {
+          "dayNumber": 5,
+          "name": "Anchorage, AK",
+          "description": "Overnight call at Alaska's largest city.",
+          "hoursInPort": 34,
+          "isCruisingDay": false
+        },
+        {
+          "dayNumber": 7,
+          "name": "At Sea – Gulf of Alaska",
+          "description": "Sea day.",
+          "hoursInPort": 0,
+          "isCruisingDay": true
+        },
+        {
+          "dayNumber": 8,
+          "name": "Valdez, AK",
+          "description": "Prince William Sound, ringed by the Chugach Mountains.",
+          "hoursInPort": 10,
+          "isCruisingDay": false
+        },
+        {
+          "dayNumber": 9,
+          "name": "At Sea – Gulf of Alaska",
+          "description": "Sea day.",
+          "hoursInPort": 0,
+          "isCruisingDay": true
+        },
+        {
+          "dayNumber": 10,
+          "name": "Hubbard Glacier",
+          "description": "Scenic cruising at the face of North America's largest tidewater glacier.",
+          "hoursInPort": 0,
+          "isCruisingDay": true
+        },
+        {
+          "dayNumber": 11,
+          "name": "Juneau, AK",
+          "description": "Mendenhall Glacier, whale watching, and the Mount Roberts Tramway.",
+          "hoursInPort": 9,
+          "isCruisingDay": false
+        },
+        {
+          "dayNumber": 12,
+          "name": "Ketchikan, AK",
+          "description": "Creek Street, totem poles, and Misty Fjords flightseeing.",
+          "hoursInPort": 8,
+          "isCruisingDay": false
+        },
+        {
+          "dayNumber": 13,
+          "name": "Prince Rupert, BC",
+          "description": "Northern British Columbia port rich in First Nations culture.",
+          "hoursInPort": 10,
+          "isCruisingDay": false
+        },
+        {
+          "dayNumber": 14,
+          "name": "At Sea – Inside Passage",
+          "description": "Sea day.",
+          "hoursInPort": 0,
+          "isCruisingDay": true
+        },
+        {
+          "dayNumber": 15,
+          "name": "Seattle, WA",
+          "description": "Return to Seattle — disembarkation day.",
+          "hoursInPort": 0,
+          "isCruisingDay": false
+        }
+      ],
+      "cabinCategories": [
+        {
+          "description": "Elegant interior stateroom with Holland America's signature Mariner's Dream bed, premium linens, and thoughtful Dutch design.",
+          "pricePerPerson": 2419,
+          "squareFeet": 182,
+          "type": "Interior"
+        },
+        {
+          "description": "Classic ocean-view stateroom with large window — ideal for scenic Inside Passage days when Alaska glides past.",
+          "pricePerPerson": 2819,
+          "squareFeet": 204,
+          "type": "Ocean View"
+        },
+        {
+          "description": "Verandah stateroom with private outdoor seating — the perfect perch for Glacier Bay's magnificent scenery.",
+          "pricePerPerson": 3919,
+          "squareFeet": 249,
+          "type": "Balcony"
+        }
+      ]
     }
   ],
   "imageCredit": "Photo: Dennis den Hamer / Wikimedia Commons (CC BY-SA 4.0)"

@@ -117,6 +117,10 @@ def build(schedules: list[dict], templates: dict[str, dict]):
     # Canal, Asia, one-way to Vancouver…) — the template's regular itinerary is usually wrong
     # there, so each needs an explicit override (even one that just confirms the default).
     verify: list[str] = []
+    # Ships that call at Seattle but sell no departure from here: {vessel: why}. Kept out of the
+    # "no template" warning, but listed in report.md so a wrong entry stays visible.
+    ns_path = HERE / "not_sold.json"
+    not_sold = {norm(k): v for k, v in json.loads(ns_path.read_text()).items()} if ns_path.exists() else {}
     for s in schedules:
         turns: dict[str, list[str]] = defaultdict(list)
         transit_days: dict[str, set[str]] = defaultdict(set)
@@ -126,6 +130,8 @@ def build(schedules: list[dict], templates: dict[str, dict]):
             else:
                 turns[norm(call["vessel"])].append(call["date"])
         for vessel, dates in turns.items():
+            if vessel in not_sold:
+                continue
             dates.sort()
             edges = {dates[0]: "first sailing of season", dates[-1]: "last sailing of season"}
             for d in dates:
@@ -145,6 +151,9 @@ def build(schedules: list[dict], templates: dict[str, dict]):
             if call["inTransit"]:
                 continue
             t = templates.get(norm(call["vessel"]))
+            if t is None and norm(call["vessel"]) in not_sold:
+                skipped.append(f"{call['vessel']} {call['date']}: {not_sold[norm(call['vessel'])]}")
+                continue
             if t is None:
                 missing[f"{call['vessel']} ({call['cruiseLine']})"].append(call["date"])
                 continue

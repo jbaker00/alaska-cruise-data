@@ -257,26 +257,15 @@
    "date": "2027-08-12",
    "lineUrl": "https://www.virginvoyages.com/book/voyage-planner/pre-checkout?currencyCode=USD&amp;packageCode=12NKSHS&amp;voyageId=BR27081212NKSHS",
    "ourEnd": "Seattle, WA",
-   "ourNights": 7,
+   "ourNights": 12,
    "ship": "Brilliant Lady",
    "source": "https://www.cruisetimetables.com/fromseattlewashington-12aug2027.html",
-   "status": "mismatch",
+   "status": "match",
    "theirEnd": "Seattle, Washington",
    "theirName": "Alaska: Inside Passage & Hubbard Glacier",
    "theirNights": 12,
-   "theirPorts": [
-    "Seattle, Washington",
-    "Ketchikan, Alaska",
-    "Sitka, Alaska",
-    "Hubbard Glacier, Alaska",
-    "Skagway, Alaska",
-    "Icy Strait Point, Alaska",
-    "Juneau, Alaska",
-    "Haines, Alaska",
-    "Victoria, British Columbia",
-    "Seattle, Washington"
-   ],
-   "theirPrices": {}
+   "theirPrices": {},
+   "verifiedOn": "2026-12-23"
   },
   "0E03AB8B-088C-5F48-918D-04BC03BB1C5E": {
    "checkedAt": "2026-12-17T10:38:24+00:00",
@@ -671,30 +660,20 @@
    "date": "2027-09-17",
    "lineUrl": "https://www.ncl.com/vacation-builder?itineraryCode=JOY10SEAKTNSITSGYICYJNUVICSEA-NIC-JOY10SEAICYJNUKTNSGYSITVICSEA&amp;packageId=24235222&amp;stateroomTypeCode=INSIDE&amp;",
    "ourEnd": "Seattle, WA",
-   "ourNights": 9,
+   "ourNights": 10,
    "ship": "Norwegian Joy",
    "source": "https://www.cruisetimetables.com/fromseattlewashington-17sep2027.html",
-   "status": "mismatch",
+   "status": "match",
    "theirEnd": "Seattle, Washington",
    "theirName": "Alaska Round-trip Seattle: Skagway, Ketchikan & Sitka",
    "theirNights": 10,
-   "theirPorts": [
-    "Seattle, Washington",
-    "Sitka, Alaska",
-    "Skagway, Alaska",
-    "Glacier Bay, Alaska",
-    "Juneau, Alaska",
-    "Icy Strait Point, Alaska",
-    "Ketchikan, Alaska",
-    "Victoria, British Columbia",
-    "Seattle, Washington"
-   ],
    "theirPrices": {
     "Balcony": 2659,
     "Inside": 1889,
     "Oceanview": 2369,
     "Suite": 3799
-   }
+   },
+   "verifiedOn": "2026-12-23"
   },
   "21637CF7-6091-5111-8814-71B43792C02D": {
    "checkedAt": "2026-12-21T10:43:24+00:00",
@@ -2821,26 +2800,16 @@
    "checkedAt": "2026-12-23T10:31:01+00:00",
    "date": "2027-08-12",
    "lineUrl": "https://www.oceaniacruises.com/cruises/RVA270812",
-   "ourEnd": "Seattle, WA",
-   "ourNights": 10,
+   "ourEnd": "Vancouver, BC",
+   "ourNights": 11,
    "ship": "Oceania Riviera",
    "source": "https://www.cruisetimetables.com/fromseattlewashington-12aug2027.html",
-   "status": "mismatch",
+   "status": "match",
    "theirEnd": "Vancouver, Canada",
    "theirName": "Alaskan Dreamscapes Seattle to Vancouver",
    "theirNights": 11,
-   "theirPorts": [
-    "Seattle, Washington",
-    "Ketchikan, Alaska",
-    "Icy Strait Point, Alaska",
-    "Skagway, Alaska",
-    "Juneau, Alaska",
-    "Klawock, Alaska",
-    "Wrangell, Alaska",
-    "Victoria, British Columbia",
-    "Vancouver, Canada"
-   ],
-   "theirPrices": {}
+   "theirPrices": {},
+   "verifiedOn": "2026-12-23"
   },
   "7C2E32DB-EACB-5F32-BD91-6AEC893C52E9": {
    "checkedAt": "2026-12-19T10:42:09+00:00",
@@ -3103,29 +3072,19 @@
    "date": "2027-08-22",
    "lineUrl": "https://www.hollandamerica.com/en/us/find-a-cruise/a7l14a/n752",
    "ourEnd": "Seattle, WA",
-   "ourNights": 7,
+   "ourNights": 14,
    "ship": "Noordam",
    "source": "https://www.cruisetimetables.com/fromseattlewashington-22aug2027.html",
-   "status": "mismatch",
+   "status": "match",
    "theirEnd": "Seattle, Washington",
    "theirName": "Great Alaska Explorer",
    "theirNights": 14,
-   "theirPorts": [
-    "Seattle, Washington",
-    "Kodiak, Alaska",
-    "Anchorage, Alaska",
-    "Valdez, Alaska",
-    "Hubbard Glacier, Alaska",
-    "Juneau, Alaska",
-    "Ketchikan, Alaska",
-    "Prince Rupert, British Columbia",
-    "Seattle, Washington"
-   ],
    "theirPrices": {
     "Inside": 2419,
     "Ocean View": 2819,
     "Verandah": 5009
-   }
+   },
+   "verifiedOn": "2026-12-23"
   },
   "8785FC67-6B24-52DB-BCA1-671428FF9548": {
    "checkedAt": "2026-12-17T10:38:24+00:00",
@@ -4707,30 +4666,20 @@
    "date": "2027-08-20",
    "lineUrl": "https://www.ncl.com/vacation-builder?itineraryCode=JOY10SEAJNUSGYHGCICYSITKTNVICSEA-NIC-JOY10SEAICYJNUKTNSITVICSEA&amp;packageId=24245720&amp;stateroomTypeCode=INSIDE&amp;",
    "ourEnd": "Seattle, WA",
-   "ourNights": 9,
+   "ourNights": 10,
    "ship": "Norwegian Joy",
    "source": "https://www.cruisetimetables.com/fromseattlewashington-20aug2027.html",
-   "status": "mismatch",
+   "status": "match",
    "theirEnd": "Seattle, Washington",
    "theirName": "Alaska Round-trip Seattle: Hubbard Glacier, Skagway & Juneau",
    "theirNights": 10,
-   "theirPorts": [
-    "Seattle, Washington",
-    "Icy Strait Point, Alaska",
-    "Hubbard Glacier, Alaska",
-    "Sitka, Alaska",
-    "Juneau, Alaska",
-    "Tracy Arm/Endicott Arm, Alaska",
-    "Ketchikan, Alaska",
-    "Victoria, British Columbia",
-    "Seattle, Washington"
-   ],
    "theirPrices": {
     "Balcony": 3219,
     "Inside": 1939,
     "Oceanview": 2669,
     "Suite": 4109
-   }
+   },
+   "verifiedOn": "2026-12-23"
   },
   "C6B8EB0E-B02D-51ED-8F3B-C7E8AF9D8D59": {
    "checkedAt": "2026-12-15T10:47:12+00:00",
@@ -4954,29 +4903,20 @@
    "date": "2027-09-16",
    "lineUrl": "https://www.carnival.com/itinerary/9-day-alaska-inside-passage-and-glacier-cruise/seattle/spirit/9-days/jab/?sailDate=09162027",
    "ourEnd": "Seattle, WA",
-   "ourNights": 7,
+   "ourNights": 9,
    "ship": "Carnival Spirit",
    "source": "https://www.cruisetimetables.com/fromseattlewashington-16sep2027.html",
-   "status": "mismatch",
+   "status": "match",
    "theirEnd": "Seattle, Washington",
    "theirName": "Alaska Inside Passage & Glacier",
    "theirNights": 9,
-   "theirPorts": [
-    "Seattle, Washington",
-    "Icy Strait Point, Alaska",
-    "Juneau, Alaska",
-    "Skagway, Alaska",
-    "Tracy Arm/Endicott Arm, Alaska",
-    "Ketchikan, Alaska",
-    "Victoria, British Columbia",
-    "Seattle, Washington"
-   ],
    "theirPrices": {
     "Balcony": 2020,
     "Interior": 1050,
     "Oceanview": 1420,
     "Suite": 3670
-   }
+   },
+   "verifiedOn": "2026-12-23"
   },
   "CF5CA345-F83B-5BFA-9CBA-17A85733E8ED": {
    "checkedAt": "2026-12-21T10:43:24+00:00",
@@ -5393,23 +5333,15 @@
    "date": "2027-08-24",
    "lineUrl": "https://www.virginvoyages.com/book/voyage-planner/pre-checkout?currencyCode=USD&amp;packageCode=9NSABC2&amp;voyageId=BR2708249NSABC2",
    "ourEnd": "Seattle, WA",
-   "ourNights": 7,
+   "ourNights": 9,
    "ship": "Brilliant Lady",
    "source": "https://www.cruisetimetables.com/fromseattlewashington-24aug2027.html",
-   "status": "mismatch",
+   "status": "match",
    "theirEnd": "Seattle, Washington",
    "theirName": "Alaska: Inside Passage & Hubbard Glacier",
    "theirNights": 9,
-   "theirPorts": [
-    "Seattle, Washington",
-    "Ketchikan, Alaska",
-    "Icy Strait Point, Alaska",
-    "Hubbard Glacier, Alaska",
-    "Sitka, Alaska",
-    "Victoria, British Columbia",
-    "Seattle, Washington"
-   ],
-   "theirPrices": {}
+   "theirPrices": {},
+   "verifiedOn": "2026-12-23"
   },
   "DC0D5061-9481-564F-B4A0-C67E1C8B7E0B": {
    "checkedAt": "2026-12-20T10:48:11+00:00",
@@ -5945,22 +5877,16 @@
    "ourNights": 14,
    "ship": "Quantum of the Seas",
    "source": "https://www.cruisetimetables.com/fromseattlewashington-27sep2027.html",
-   "status": "mismatch",
+   "status": "match",
    "theirEnd": "Yokohama, Japan",
    "theirName": "Seattle To Tokyo Cruise",
    "theirNights": 14,
-   "theirPorts": [
-    "Seattle, Washington",
-    "Hakodate, Japan",
-    "Akita, Japan",
-    "Muroran, Japan",
-    "Yokohama, Japan"
-   ],
    "theirPrices": {
     "Balcony": 1634,
     "Interior": 1500,
     "Outside": 1514
-   }
+   },
+   "verifiedOn": "2026-12-19"
   },
   "F4E8B4D9-A5CE-5974-BE69-539DEC06FB63": {
    "checkedAt": "2026-12-19T10:42:09+00:00",

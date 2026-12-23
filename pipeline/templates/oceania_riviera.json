@@ -458,6 +458,119 @@
       ],
       "note": "11-night sailing (weekly check); ports approximated from the 10-night template — confirm.",
       "durationNights": 11
+    },
+    {
+      "dates": [
+        "2027-08-12"
+      ],
+      "note": "11-night one-way Seattle → Vancouver (cruisetimetables.com, day-by-day; agrees with Oceania 2027 Alaska announcement). Fares as listed 2026-12-23.",
+      "durationNights": 11,
+      "portsOfCall": [
+        {
+          "dayNumber": 1,
+          "name": "Seattle, WA",
+          "description": "Embarkation for a 11-night Alaska one-way to Vancouver.",
+          "hoursInPort": 0,
+          "isCruisingDay": false
+        },
+        {
+          "dayNumber": 2,
+          "name": "At Sea – Inside Passage",
+          "description": "Sea day.",
+          "hoursInPort": 0,
+          "isCruisingDay": true
+        },
+        {
+          "dayNumber": 3,
+          "name": "Ketchikan, AK",
+          "description": "Creek Street, totem poles, and Misty Fjords flightseeing.",
+          "hoursInPort": 8,
+          "isCruisingDay": false
+        },
+        {
+          "dayNumber": 4,
+          "name": "Icy Strait Point, AK",
+          "description": "Whale watching and the ZipRider at a Tlingit-owned port.",
+          "hoursInPort": 8,
+          "isCruisingDay": false
+        },
+        {
+          "dayNumber": 5,
+          "name": "Skagway, AK",
+          "description": "Gold Rush town and the White Pass & Yukon Route railway.",
+          "hoursInPort": 14,
+          "isCruisingDay": false
+        },
+        {
+          "dayNumber": 6,
+          "name": "At Sea – Inside Passage",
+          "description": "Sea day.",
+          "hoursInPort": 0,
+          "isCruisingDay": true
+        },
+        {
+          "dayNumber": 7,
+          "name": "Juneau, AK",
+          "description": "Mendenhall Glacier, whale watching, and the Mount Roberts Tramway.",
+          "hoursInPort": 8,
+          "isCruisingDay": false
+        },
+        {
+          "dayNumber": 8,
+          "name": "Klawock, AK",
+          "description": "Totem park on Prince of Wales Island.",
+          "hoursInPort": 9,
+          "isCruisingDay": false
+        },
+        {
+          "dayNumber": 9,
+          "name": "Wrangell, AK",
+          "description": "A small, authentic Alaska town — Petroglyph Beach and the Stikine River.",
+          "hoursInPort": 9,
+          "isCruisingDay": false
+        },
+        {
+          "dayNumber": 10,
+          "name": "At Sea – Inside Passage",
+          "description": "Sea day.",
+          "hoursInPort": 0,
+          "isCruisingDay": true
+        },
+        {
+          "dayNumber": 11,
+          "name": "Victoria, BC",
+          "description": "A call in British Columbia's capital.",
+          "hoursInPort": 8,
+          "isCruisingDay": false
+        },
+        {
+          "dayNumber": 12,
+          "name": "Vancouver, BC",
+          "description": "Disembarkation in Vancouver, Canada.",
+          "hoursInPort": 0,
+          "isCruisingDay": false
+        }
+      ],
+      "cabinCategories": [
+        {
+          "description": "Veranda stateroom — Oceania Riviera's entry category features gorgeous teak verandas, Tranquility Beds, and the finest cuisine at sea included in every sailing.",
+          "pricePerPerson": 6899,
+          "squareFeet": 282,
+          "type": "Balcony"
+        },
+        {
+          "description": "Concierge Level Veranda stateroom — enhanced amenities, priority embarkation, upgraded welcome amenities, and access to the Concierge Lounge.",
+          "pricePerPerson": 5949,
+          "squareFeet": 282,
+          "type": "Ocean View"
+        },
+        {
+          "description": "Penthouse Suite with butler service, Bulgari bath amenities, and access to the exclusive Privée private dining room. The finest non-world-cruise Alaska suite available.",
+          "pricePerPerson": 9699,
+          "squareFeet": 420,
+          "type": "Suite"
+        }
+      ]
     }
   ],
   "imageCredit": "Photo: Christian Ferrer / Wikimedia Commons (CC BY-SA 4.0)",

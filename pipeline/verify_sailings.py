@@ -44,9 +44,13 @@ def norm_ship(name: str) -> str:
     return re.sub(r"[^a-z0-9]", "", name.lower().replace("of the", "ofthe"))
 
 
-def city(port: str) -> str:
-    """'Vancouver, BC' / 'Vancouver, Canada' / 'Tokyo (Yokohama), Japan' → 'vancouver' / 'tokyo'."""
-    return re.sub(r"[^a-z]", "", re.split(r"[,(]", port)[0].lower())
+def cities(port: str) -> set[str]:
+    """'Vancouver, BC' → {'vancouver'}; 'Tokyo (Yokohama), Japan' → {'tokyo', 'yokohama'}."""
+    return {c for c in (re.sub(r"[^a-z]", "", p.lower()) for p in re.split(r"[()]", port.split(",")[0])) if c}
+
+
+def same_port(a: str, b: str) -> bool:
+    return bool(cities(a) & cities(b))
 
 
 def fetch(d: date) -> str:
@@ -139,7 +143,7 @@ def main() -> int:
             if not same_ship:
                 results[c["id"]] = {**base, "status": "not_listed"}
                 continue
-            exact = [l for l in same_ship if l["nights"] == c["durationNights"] and city(l["end"]) == city(ours_end)]
+            exact = [l for l in same_ship if l["nights"] == c["durationNights"] and same_port(l["end"], ours_end)]
             best = exact[0] if exact else min(same_ship, key=lambda l: abs(l["nights"] - c["durationNights"]))
             status = "match" if exact else "mismatch"
             verified_on = None

@@ -220,6 +220,201 @@
           "type": "Suite"
         }
       ]
+    },
+    {
+      "dates": [
+        "2027-08-12"
+      ],
+      "note": "12-night Alaska round-trip (cruisetimetables.com, day-by-day; agrees with 12-day gap to the next Port of Seattle call). Fares as listed 2026-12-23.",
+      "durationNights": 12,
+      "portsOfCall": [
+        {
+          "dayNumber": 1,
+          "name": "Seattle, WA",
+          "description": "Embarkation for a 12-night Alaska round-trip.",
+          "hoursInPort": 0,
+          "isCruisingDay": false
+        },
+        {
+          "dayNumber": 2,
+          "name": "At Sea – Inside Passage",
+          "description": "Sea day.",
+          "hoursInPort": 0,
+          "isCruisingDay": true
+        },
+        {
+          "dayNumber": 3,
+          "name": "Ketchikan, AK",
+          "description": "Creek Street, totem poles, and Misty Fjords flightseeing.",
+          "hoursInPort": 8,
+          "isCruisingDay": false
+        },
+        {
+          "dayNumber": 4,
+          "name": "Sitka, AK",
+          "description": "Russian and Tlingit history, sea otters, and Sitka National Historical Park.",
+          "hoursInPort": 9,
+          "isCruisingDay": false
+        },
+        {
+          "dayNumber": 5,
+          "name": "Hubbard Glacier",
+          "description": "Scenic cruising at the face of North America's largest tidewater glacier.",
+          "hoursInPort": 0,
+          "isCruisingDay": true
+        },
+        {
+          "dayNumber": 6,
+          "name": "Skagway, AK",
+          "description": "Gold Rush town and the White Pass & Yukon Route railway.",
+          "hoursInPort": 15,
+          "isCruisingDay": false
+        },
+        {
+          "dayNumber": 7,
+          "name": "Icy Strait Point, AK",
+          "description": "Whale watching and the ZipRider at a Tlingit-owned port.",
+          "hoursInPort": 11,
+          "isCruisingDay": false
+        },
+        {
+          "dayNumber": 8,
+          "name": "Juneau, AK",
+          "description": "Mendenhall Glacier, whale watching, and the Mount Roberts Tramway.",
+          "hoursInPort": 12,
+          "isCruisingDay": false
+        },
+        {
+          "dayNumber": 9,
+          "name": "Haines, AK",
+          "description": "Chilkat Valley scenery and bald eagles.",
+          "hoursInPort": 10,
+          "isCruisingDay": false
+        },
+        {
+          "dayNumber": 10,
+          "name": "At Sea – Inside Passage",
+          "description": "Sea day.",
+          "hoursInPort": 0,
+          "isCruisingDay": true
+        },
+        {
+          "dayNumber": 11,
+          "name": "At Sea – Inside Passage",
+          "description": "Sea day.",
+          "hoursInPort": 0,
+          "isCruisingDay": true
+        },
+        {
+          "dayNumber": 12,
+          "name": "Victoria, BC",
+          "description": "A call in British Columbia's capital.",
+          "hoursInPort": 10,
+          "isCruisingDay": false
+        },
+        {
+          "dayNumber": 13,
+          "name": "Seattle, WA",
+          "description": "Return to Seattle — disembarkation day.",
+          "hoursInPort": 0,
+          "isCruisingDay": false
+        }
+      ],
+      "cabinCategories": [
+        {
+          "description": "Sea View cabin — Virgin Voyages' entry-level category features designer interiors and a hammock in every cabin. All dining and gratuities included.",
+          "pricePerPerson": 2989,
+          "squareFeet": 185,
+          "type": "Ocean View"
+        }
+      ]
+    },
+    {
+      "dates": [
+        "2027-08-24"
+      ],
+      "note": "9-night Alaska round-trip (cruisetimetables.com, day-by-day; agrees with 9-day gap to the next Port of Seattle call). Fares as listed 2026-12-23.",
+      "durationNights": 9,
+      "portsOfCall": [
+        {
+          "dayNumber": 1,
+          "name": "Seattle, WA",
+          "description": "Embarkation for a 9-night Alaska round-trip.",
+          "hoursInPort": 0,
+          "isCruisingDay": false
+        },
+        {
+          "dayNumber": 2,
+          "name": "At Sea – Inside Passage",
+          "description": "Sea day.",
+          "hoursInPort": 0,
+          "isCruisingDay": true
+        },
+        {
+          "dayNumber": 3,
+          "name": "Ketchikan, AK",
+          "description": "Creek Street, totem poles, and Misty Fjords flightseeing.",
+          "hoursInPort": 8,
+          "isCruisingDay": false
+        },
+        {
+          "dayNumber": 4,
+          "name": "Icy Strait Point, AK",
+          "description": "Whale watching and the ZipRider at a Tlingit-owned port.",
+          "hoursInPort": 8,
+          "isCruisingDay": false
+        },
+        {
+          "dayNumber": 5,
+          "name": "Hubbard Glacier",
+          "description": "Scenic cruising at the face of North America's largest tidewater glacier.",
+          "hoursInPort": 0,
+          "isCruisingDay": true
+        },
+        {
+          "dayNumber": 6,
+          "name": "Sitka, AK",
+          "description": "Russian and Tlingit history, sea otters, and Sitka National Historical Park.",
+          "hoursInPort": 11,
+          "isCruisingDay": false
+        },
+        {
+          "dayNumber": 7,
+          "name": "At Sea – Inside Passage",
+          "description": "Sea day.",
+          "hoursInPort": 0,
+          "isCruisingDay": true
+        },
+        {
+          "dayNumber": 8,
+          "name": "At Sea – Inside Passage",
+          "description": "Sea day.",
+          "hoursInPort": 0,
+          "isCruisingDay": true
+        },
+        {
+          "dayNumber": 9,
+          "name": "Victoria, BC",
+          "description": "A call in British Columbia's capital.",
+          "hoursInPort": 10,
+          "isCruisingDay": false
+        },
+        {
+          "dayNumber": 10,
+          "name": "Seattle, WA",
+          "description": "Return to Seattle — disembarkation day.",
+          "hoursInPort": 0,
+          "isCruisingDay": false
+        }
+      ],
+      "cabinCategories": [
+        {
+          "description": "Sea View cabin — Virgin Voyages' entry-level category features designer interiors and a hammock in every cabin. All dining and gratuities included.",
+          "pricePerPerson": 2202,
+          "squareFeet": 185,
+          "type": "Ocean View"
+        }
+      ]
     }
   ],
   "imageCredit": "Photo: Aztec246 / Wikimedia Commons (CC BY-SA 4.0)",

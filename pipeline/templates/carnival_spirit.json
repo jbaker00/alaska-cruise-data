@@ -401,6 +401,111 @@
           "type": "Balcony"
         }
       ]
+    },
+    {
+      "dates": [
+        "2027-09-16"
+      ],
+      "note": "9-night Alaska round-trip (cruisetimetables.com, day-by-day; agrees with 9-day gap to the next Port of Seattle call). Fares as listed 2026-12-23.",
+      "durationNights": 9,
+      "portsOfCall": [
+        {
+          "dayNumber": 1,
+          "name": "Seattle, WA",
+          "description": "Embarkation for a 9-night Alaska round-trip.",
+          "hoursInPort": 0,
+          "isCruisingDay": false
+        },
+        {
+          "dayNumber": 2,
+          "name": "At Sea – Inside Passage",
+          "description": "Sea day.",
+          "hoursInPort": 0,
+          "isCruisingDay": true
+        },
+        {
+          "dayNumber": 3,
+          "name": "Icy Strait Point, AK",
+          "description": "Whale watching and the ZipRider at a Tlingit-owned port.",
+          "hoursInPort": 7,
+          "isCruisingDay": false
+        },
+        {
+          "dayNumber": 4,
+          "name": "Juneau, AK",
+          "description": "Mendenhall Glacier, whale watching, and the Mount Roberts Tramway.",
+          "hoursInPort": 10,
+          "isCruisingDay": false
+        },
+        {
+          "dayNumber": 5,
+          "name": "Skagway, AK",
+          "description": "Gold Rush town and the White Pass & Yukon Route railway.",
+          "hoursInPort": 12,
+          "isCruisingDay": false
+        },
+        {
+          "dayNumber": 6,
+          "name": "Endicott Arm & Dawes Glacier",
+          "description": "Scenic fjord cruising (Tracy Arm or Endicott Arm, depending on ice).",
+          "hoursInPort": 0,
+          "isCruisingDay": true
+        },
+        {
+          "dayNumber": 7,
+          "name": "Ketchikan, AK",
+          "description": "Creek Street, totem poles, and Misty Fjords flightseeing.",
+          "hoursInPort": 9,
+          "isCruisingDay": false
+        },
+        {
+          "dayNumber": 8,
+          "name": "At Sea – Inside Passage",
+          "description": "Sea day.",
+          "hoursInPort": 0,
+          "isCruisingDay": true
+        },
+        {
+          "dayNumber": 9,
+          "name": "Victoria, BC",
+          "description": "A call in British Columbia's capital.",
+          "hoursInPort": 9,
+          "isCruisingDay": false
+        },
+        {
+          "dayNumber": 10,
+          "name": "Seattle, WA",
+          "description": "Return to Seattle — disembarkation day.",
+          "hoursInPort": 0,
+          "isCruisingDay": false
+        }
+      ],
+      "cabinCategories": [
+        {
+          "description": "Carnival Spirit interior cabin — the best value Alaska cabin afloat. All the essentials at the most affordable Alaska cruise price from Seattle.",
+          "pricePerPerson": 1050,
+          "squareFeet": 158,
+          "type": "Interior"
+        },
+        {
+          "description": "Ocean view cabin with large window — watch Alaska's stunning coastline from your room without breaking the bank.",
+          "pricePerPerson": 1420,
+          "squareFeet": 185,
+          "type": "Ocean View"
+        },
+        {
+          "description": "Private balcony cabin at an incredible value. Enjoy fresh Alaska air and wildlife sightings from your own outdoor space.",
+          "pricePerPerson": 2020,
+          "squareFeet": 220,
+          "type": "Balcony"
+        },
+        {
+          "description": "Grand Suite with separate living area, whirlpool tub, priority boarding, and Carnival's most spacious accommodation.",
+          "pricePerPerson": 3670,
+          "squareFeet": 430,
+          "type": "Suite"
+        }
+      ]
     }
   ],
   "imageCredit": "Photo: Martinvl / Wikimedia Commons (CC BY-SA 4.0)"
