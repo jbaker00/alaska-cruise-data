@@ -1,10 +1,6 @@
-# Cruise dataset v202612221046
+# Cruise dataset v202612231756
 
 669 cruises from 2026 published 2026-04-20, 2027 (preliminary) published 2026-10-02
-
-## ⚠️ Ships with no template (sailings omitted)
-
-- **Greg Mortimer (Aurora Expeditions)** — 4 departures: 2027-05-03, 2027-05-04, 2027-05-05, 2027-05-06
 
 ## ⚠️ Schedule anomalies (check itinerary/duration)
 
@@ -18,14 +14,16 @@
 - Oceania Riviera: 2026-07-21 is 10 nights but next departure is 2026-07-28 (7 days later)
 - Oceania Riviera: 2026-07-28 is 10 nights but next departure is 2026-08-06 (9 days later)
 - Oceania Riviera: 2026-08-06 is 10 nights but next departure is 2026-08-13 (7 days later)
-- VERIFY greg mortimer 2027-05-03: first sailing of season
-- VERIFY greg mortimer 2027-05-06: last sailing of season
 
 ## Skipped by override
 
 - Anthem of the Seas 2026-09-30: Arrival only — port-of-call stop on a Vancouver → Honolulu cruise; US law (PVSA) doesn't allow Seattle → Honolulu, so it isn't a Seattle departure.
 - Norwegian Bliss 2026-10-10: Arrival only — last 2026 Alaska cruise returns; the ship leaves empty for its Los Angeles winter season.
 - Norwegian Encore 2026-10-11: Arrival only — last 2026 Alaska cruise (Oct 4) returns; no Seattle departure is sold.
+- Greg Mortimer 2027-05-03: May 3–6, 2027 calls look like a stay in port: no Seattle departure found on sale; the ship sells from Vancouver on May 7 (checked 2026-12-23).
+- Greg Mortimer 2027-05-04: May 3–6, 2027 calls look like a stay in port: no Seattle departure found on sale; the ship sells from Vancouver on May 7 (checked 2026-12-23).
+- Greg Mortimer 2027-05-05: May 3–6, 2027 calls look like a stay in port: no Seattle departure found on sale; the ship sells from Vancouver on May 7 (checked 2026-12-23).
+- Greg Mortimer 2027-05-06: May 3–6, 2027 calls look like a stay in port: no Seattle departure found on sale; the ship sells from Vancouver on May 7 (checked 2026-12-23).
 - Carnival Legend 2027-10-07: Arrival only — the Hawaii cruise returns this day; no bookable Seattle departure found.
 - Norwegian Bliss 2027-10-16: Arrival only — last 2027 Alaska cruise (Oct 9) returns; no Seattle departure is sold.
 - Norwegian Encore 2027-10-17: Arrival only — last 2027 Alaska cruise returns; no Seattle departure is sold.
@@ -70,13 +68,20 @@
 - Norwegian Joy 2027-07-30: Summer 2027: 7-night round-trips (weekly check mismatch, confirmed via cruisesheet / alaskacruises.com). Aug 13 added: 7-day gap to next departure.
 - Oceania Riviera 2027-08-05: Summer 2027: 7-night 'Visions of Alaska' round-trips (weekly check mismatch, confirmed via cruiseweb / jetsetterguide).
 - Norwegian Joy 2027-08-06: Summer 2027: 7-night round-trips (weekly check mismatch, confirmed via cruisesheet / alaskacruises.com). Aug 13 added: 7-day gap to next departure.
+- Oceania Riviera 2027-08-12: 11-night one-way Seattle → Vancouver (cruisetimetables.com, day-by-day; agrees with Oceania 2027 Alaska announcement). Fares as listed 2026-12-23.
+- Brilliant Lady 2027-08-12: 12-night Alaska round-trip (cruisetimetables.com, day-by-day; agrees with 12-day gap to the next Port of Seattle call). Fares as listed 2026-12-23.
 - Norwegian Joy 2027-08-13: Summer 2027: 7-night round-trips (weekly check mismatch, confirmed via cruisesheet / alaskacruises.com). Aug 13 added: 7-day gap to next departure.
+- Norwegian Joy 2027-08-20: 10-night Alaska round-trip (cruisetimetables.com, day-by-day; agrees with 10-day gap to the next Port of Seattle call). Fares as listed 2026-12-23.
+- Noordam 2027-08-22: 14-night Alaska round-trip (cruisetimetables.com, day-by-day; agrees with 14-day gap to the next Port of Seattle call). Fares as listed 2026-12-23.
+- Brilliant Lady 2027-08-24: 9-night Alaska round-trip (cruisetimetables.com, day-by-day; agrees with 9-day gap to the next Port of Seattle call). Fares as listed 2026-12-23.
 - Oceania Riviera 2027-09-02: 11-night Alaska one-way Seattle → Vancouver (cruisetimetables.com).
 - Brilliant Lady 2027-09-02: 8-night Alaska one-way Seattle → Vancouver (cruisetimetables.com).
 - Royal Princess 2027-09-11: 10-night Alaska one-way Seattle → Vancouver with Glacier Bay (cruisetimetables.com).
 - Noordam 2027-09-12: 13-night one-way Seattle → Tokyo via Ketchikan (cruisetimetables.com); a 27-night extension is also sold.
 - Noordam 2027-09-12 (also sold): 27-night Seattle → Tokyo with a Japan & South Korea circle.
 - Norwegian Jade 2027-09-14: Unverified: some fare sites show Jade on Vancouver–Whittier runs this week. Confirm before promoting.
+- Carnival Spirit 2027-09-16: 9-night Alaska round-trip (cruisetimetables.com, day-by-day; agrees with 9-day gap to the next Port of Seattle call). Fares as listed 2026-12-23.
+- Norwegian Joy 2027-09-17: 10-night Alaska round-trip (cruisetimetables.com, day-by-day; agrees with 10-day gap to the next Port of Seattle call). Fares as listed 2026-12-23.
 - Westerdam 2027-09-19: 34-night one-way Seattle → Sydney 'Legendary South Pacific Crossing' (a 48-night extension to Auckland is also sold).
 - Carnival Legend 2027-09-21: 16-night Hawaii round-trip (season finale).
 - Celebrity Edge 2027-09-24: 7-night Alaska one-way Seattle → Vancouver (cruisetimetables.com).
