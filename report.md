@@ -1,25 +1,9 @@
-# Cruise dataset v202612291055
+# Cruise dataset v202701011056
 
-669 cruises from 2026 published 2026-04-20, 2027 (preliminary) published 2026-10-02
-
-## ⚠️ Schedule anomalies (check itinerary/duration)
-
-- Queen Elizabeth: 2026-05-14 is 10 nights but next departure is 2026-05-21 (7 days later)
-- Queen Elizabeth: 2026-06-02 is 10 nights but next departure is 2026-06-11 (9 days later)
-- Queen Elizabeth: 2026-06-22 is 10 nights but next departure is 2026-07-01 (9 days later)
-- Queen Elizabeth: 2026-07-01 is 10 nights but next departure is 2026-07-09 (8 days later)
-- Queen Elizabeth: 2026-08-20 is 10 nights but next departure is 2026-08-27 (7 days later)
-- Queen Elizabeth: 2026-09-17 is 10 nights but next departure is 2026-09-24 (7 days later)
-- Oceania Riviera: 2026-07-14 is 10 nights but next departure is 2026-07-21 (7 days later)
-- Oceania Riviera: 2026-07-21 is 10 nights but next departure is 2026-07-28 (7 days later)
-- Oceania Riviera: 2026-07-28 is 10 nights but next departure is 2026-08-06 (9 days later)
-- Oceania Riviera: 2026-08-06 is 10 nights but next departure is 2026-08-13 (7 days later)
+353 cruises from 2027 (preliminary) published 2026-10-02
 
 ## Skipped by override
 
-- Anthem of the Seas 2026-09-30: Arrival only — port-of-call stop on a Vancouver → Honolulu cruise; US law (PVSA) doesn't allow Seattle → Honolulu, so it isn't a Seattle departure.
-- Norwegian Bliss 2026-10-10: Arrival only — last 2026 Alaska cruise returns; the ship leaves empty for its Los Angeles winter season.
-- Norwegian Encore 2026-10-11: Arrival only — last 2026 Alaska cruise (Oct 4) returns; no Seattle departure is sold.
 - Greg Mortimer 2027-05-03: May 3–6, 2027 calls look like a stay in port: no Seattle departure found on sale; the ship sells from Vancouver on May 7 (checked 2026-12-23).
 - Greg Mortimer 2027-05-04: May 3–6, 2027 calls look like a stay in port: no Seattle departure found on sale; the ship sells from Vancouver on May 7 (checked 2026-12-23).
 - Greg Mortimer 2027-05-05: May 3–6, 2027 calls look like a stay in port: no Seattle departure found on sale; the ship sells from Vancouver on May 7 (checked 2026-12-23).
@@ -30,10 +14,6 @@
 
 ## Overridden / flagged departures
 
-- Eurodam 2026-10-03: 21-night one-way Seattle → Fort Lauderdale via the Panama Canal; also sold as a 1-night to Vancouver.
-- Eurodam 2026-10-03 (also sold): 1-night Seattle → Vancouver getaway (first leg of the canal voyage).
-- Carnival Spirit 2026-10-08: 16-night one-way Seattle → Mobile via the Panama Canal (cruisetimetables.com).
-- Noordam 2026-10-11: 34-night one-way Seattle → Sydney via Hawaii & South Pacific (cruisetimetables.com); fares estimated.
 - Carnival Spirit 2027-04-14: 15-night Hawaii round-trip, season opener (cruisetimetables.com).
 - Carnival Legend 2027-04-20: Verified: standard Alaska round-trip (cruisetimetables.com).
 - Eurodam 2027-04-24: Verified: standard Alaska round-trip (cruisetimetables.com).

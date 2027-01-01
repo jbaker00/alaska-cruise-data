@@ -1,16 +1,10 @@
 {
-  "version": 202612291055,
+  "version": 202701011056,
   "schema": 1,
-  "generatedAt": "2026-12-29T10:55:01+00:00",
-  "cruiseCount": 669,
-  "sha256": "b8813ebd3961aa09c9ff41ca63b40395f80c5e708c2a92334c296eb0ed26dcd1",
+  "generatedAt": "2027-01-01T10:56:35+00:00",
+  "cruiseCount": 353,
+  "sha256": "79962f76e646c8170791a51e8fd4d928b4133f5b05f86b02f519fe69a67a5374",
   "seasons": [
-    {
-      "year": 2026,
-      "published": "2026-04-20",
-      "preliminary": false,
-      "source": "2026 Cruise Schedule 4.20.26.pdf"
-    },
     {
       "year": 2027,
       "published": "2026-10-02",
